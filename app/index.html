@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple House — Household Budget</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Maple House is a household budget site: track income and spending, set monthly budgets, pay the bills on time and save for goals — all in one place, stored on your own device.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/"><b>Maple House</b><span>Household budget</span></a>
+    <nav class="nav" aria-label="Main pages">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+    <div class="month-switch" role="group" aria-label="Choose month">
+      <button id="month-prev" aria-label="Previous month">‹</button>
+      <strong id="month-label">November 2026</strong>
+      <button id="month-next" aria-label="Next month">›</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite">
+  <noscript><p style="padding:24px">Maple House needs JavaScript to add up your money. Please enable it and reload.</p></noscript>
+</main>
+
+<footer class="wrap footer">
+  <p><strong>Maple House</strong> — a household budget for Maya &amp; Tom Rivera, June (9) and Biscuit the dog. Everything is stored on this device only (localStorage); nothing leaves your browser, and there are no accounts, ads or tracking.</p>
+  <p>Demo data is fictional. Add your own transactions, change the budgets, tick off the bills — then export a backup whenever you like.</p>
+  <div class="tools">
+    <button class="btn secondary small" id="export-btn">Export backup (JSON)</button>
+    <button class="btn secondary small" id="import-btn">Import backup</button>
+    <input type="file" id="import-file" accept="application/json" hidden>
+    <button class="btn secondary small" id="reset-btn">Reset demo data</button>
+  </div>
+</footer>
+
+<dialog id="modal" aria-label="Edit form"></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
